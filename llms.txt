@@ -1,0 +1,24 @@
+# Kesar Threads Boutique
+
+> Designer clothing boutique in C-Scheme, Jaipur, Rajasthan. Bridal lehengas, festive sarees, hand-block-print kurtas and everyday wear, with custom tailoring and alterations. Open every day 11 am to 8:30 pm.
+
+Kesar Threads Boutique is a designer boutique in C-Scheme, Jaipur, for bridal lehengas, festive sarees and everyday kurtas in hand-block prints, with in-house tailoring and alterations.
+
+- Address: D-42, Prithviraj Road, C-Scheme, Jaipur, Rajasthan 302001, India
+- Phone: +91 98290 47316
+- Opening hours: Monday to Sunday, 11:00–20:30
+- Price range: ₹1,200–₹85,000
+- Known for: Bridal lehengas, Sanganeri and Bagru hand-block prints, gota-patti work, custom fitting
+- Languages: Hindi, English, Rajasthani
+- Founded: 2016
+
+## Pages
+
+- [Home](https://sunny-kanlas.github.io/test-website-retail-store/): Boutique overview, why shoppers choose us, hours and FAQ
+- [About](https://sunny-kanlas.github.io/test-website-retail-store/about.html): Founder story, craft partners and values
+- [Bridal](https://sunny-kanlas.github.io/test-website-retail-store/collections/bridal-designer-wear.html): Bridal lehengas, designer sarees and family wear with prices
+- [Everyday](https://sunny-kanlas.github.io/test-website-retail-store/collections/everyday-casual-wear.html): Everyday kurtas, co-ord sets and dupattas with prices
+- [Lookbook](https://sunny-kanlas.github.io/test-website-retail-store/lookbook.html): Seasonal styling ideas for weddings and festivals
+- [Visit](https://sunny-kanlas.github.io/test-website-retail-store/store-locator.html): Address, directions, parking and map
+- [Contact](https://sunny-kanlas.github.io/test-website-retail-store/contact.html): Phone, WhatsApp and appointment form
+- [Blog](https://sunny-kanlas.github.io/test-website-retail-store/blog.html): Articles on bridal shopping and fabric care
